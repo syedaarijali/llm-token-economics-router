@@ -1,0 +1,22 @@
+models:
+  - model_name: economy-small
+    tier: small
+    input_cost_per_1m_tokens: 0.15
+    output_cost_per_1m_tokens: 0.60
+    average_latency_seconds: 0.35
+    historical_quality_score: 0.74
+    max_complexity: easy
+  - model_name: balanced-mid
+    tier: mid
+    input_cost_per_1m_tokens: 1.00
+    output_cost_per_1m_tokens: 4.00
+    average_latency_seconds: 0.90
+    historical_quality_score: 0.88
+    max_complexity: medium
+  - model_name: premium-large
+    tier: premium
+    input_cost_per_1m_tokens: 5.00
+    output_cost_per_1m_tokens: 15.00
+    average_latency_seconds: 1.80
+    historical_quality_score: 0.96
+    max_complexity: hard

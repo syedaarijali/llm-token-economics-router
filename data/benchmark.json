@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "task-001",
+    "category": "summarization",
+    "difficulty": "easy",
+    "prompt": "Summarize the following easy passage into three bullets: Project update 1 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-002",
+    "category": "classification",
+    "difficulty": "medium",
+    "prompt": "Classify the sentiment and urgency of customer message 2: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-003",
+    "category": "information_extraction",
+    "difficulty": "hard",
+    "prompt": "Extract people, dates, and organizations as JSON from record 3: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-004",
+    "category": "sql_generation",
+    "difficulty": "easy",
+    "prompt": "Generate SQL for task 4: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-005",
+    "category": "business_analysis",
+    "difficulty": "medium",
+    "prompt": "Analyze business scenario 5: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-006",
+    "category": "reasoning",
+    "difficulty": "hard",
+    "prompt": "Reason step by step for puzzle 6: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-007",
+    "category": "coding",
+    "difficulty": "easy",
+    "prompt": "Write and explain a Python function for case 7 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-008",
+    "category": "structured_output",
+    "difficulty": "medium",
+    "prompt": "Return JSON for item 8 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-009",
+    "category": "summarization",
+    "difficulty": "hard",
+    "prompt": "Summarize the following hard passage into three bullets: Project update 9 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-010",
+    "category": "classification",
+    "difficulty": "easy",
+    "prompt": "Classify the sentiment and urgency of customer message 10: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-011",
+    "category": "information_extraction",
+    "difficulty": "medium",
+    "prompt": "Extract people, dates, and organizations as JSON from record 11: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-012",
+    "category": "sql_generation",
+    "difficulty": "hard",
+    "prompt": "Generate SQL for task 12: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-013",
+    "category": "business_analysis",
+    "difficulty": "easy",
+    "prompt": "Analyze business scenario 13: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-014",
+    "category": "reasoning",
+    "difficulty": "medium",
+    "prompt": "Reason step by step for puzzle 14: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-015",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "Write and explain a Python function for case 15 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-016",
+    "category": "structured_output",
+    "difficulty": "easy",
+    "prompt": "Return JSON for item 16 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-017",
+    "category": "summarization",
+    "difficulty": "medium",
+    "prompt": "Summarize the following medium passage into three bullets: Project update 17 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-018",
+    "category": "classification",
+    "difficulty": "hard",
+    "prompt": "Classify the sentiment and urgency of customer message 18: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-019",
+    "category": "information_extraction",
+    "difficulty": "easy",
+    "prompt": "Extract people, dates, and organizations as JSON from record 19: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-020",
+    "category": "sql_generation",
+    "difficulty": "medium",
+    "prompt": "Generate SQL for task 20: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-021",
+    "category": "business_analysis",
+    "difficulty": "hard",
+    "prompt": "Analyze business scenario 21: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-022",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "Reason step by step for puzzle 22: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-023",
+    "category": "coding",
+    "difficulty": "medium",
+    "prompt": "Write and explain a Python function for case 23 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-024",
+    "category": "structured_output",
+    "difficulty": "hard",
+    "prompt": "Return JSON for item 24 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-025",
+    "category": "summarization",
+    "difficulty": "easy",
+    "prompt": "Summarize the following easy passage into three bullets: Project update 25 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-026",
+    "category": "classification",
+    "difficulty": "medium",
+    "prompt": "Classify the sentiment and urgency of customer message 26: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-027",
+    "category": "information_extraction",
+    "difficulty": "hard",
+    "prompt": "Extract people, dates, and organizations as JSON from record 27: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-028",
+    "category": "sql_generation",
+    "difficulty": "easy",
+    "prompt": "Generate SQL for task 28: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-029",
+    "category": "business_analysis",
+    "difficulty": "medium",
+    "prompt": "Analyze business scenario 29: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-030",
+    "category": "reasoning",
+    "difficulty": "hard",
+    "prompt": "Reason step by step for puzzle 30: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-031",
+    "category": "coding",
+    "difficulty": "easy",
+    "prompt": "Write and explain a Python function for case 31 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-032",
+    "category": "structured_output",
+    "difficulty": "medium",
+    "prompt": "Return JSON for item 32 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-033",
+    "category": "summarization",
+    "difficulty": "hard",
+    "prompt": "Summarize the following hard passage into three bullets: Project update 33 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-034",
+    "category": "classification",
+    "difficulty": "easy",
+    "prompt": "Classify the sentiment and urgency of customer message 34: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-035",
+    "category": "information_extraction",
+    "difficulty": "medium",
+    "prompt": "Extract people, dates, and organizations as JSON from record 35: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-036",
+    "category": "sql_generation",
+    "difficulty": "hard",
+    "prompt": "Generate SQL for task 36: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-037",
+    "category": "business_analysis",
+    "difficulty": "easy",
+    "prompt": "Analyze business scenario 37: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-038",
+    "category": "reasoning",
+    "difficulty": "medium",
+    "prompt": "Reason step by step for puzzle 38: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-039",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "Write and explain a Python function for case 39 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-040",
+    "category": "structured_output",
+    "difficulty": "easy",
+    "prompt": "Return JSON for item 40 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-041",
+    "category": "summarization",
+    "difficulty": "medium",
+    "prompt": "Summarize the following medium passage into three bullets: Project update 41 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-042",
+    "category": "classification",
+    "difficulty": "hard",
+    "prompt": "Classify the sentiment and urgency of customer message 42: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-043",
+    "category": "information_extraction",
+    "difficulty": "easy",
+    "prompt": "Extract people, dates, and organizations as JSON from record 43: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-044",
+    "category": "sql_generation",
+    "difficulty": "medium",
+    "prompt": "Generate SQL for task 44: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-045",
+    "category": "business_analysis",
+    "difficulty": "hard",
+    "prompt": "Analyze business scenario 45: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-046",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "Reason step by step for puzzle 46: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-047",
+    "category": "coding",
+    "difficulty": "medium",
+    "prompt": "Write and explain a Python function for case 47 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-048",
+    "category": "structured_output",
+    "difficulty": "hard",
+    "prompt": "Return JSON for item 48 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-049",
+    "category": "summarization",
+    "difficulty": "easy",
+    "prompt": "Summarize the following easy passage into three bullets: Project update 49 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-050",
+    "category": "classification",
+    "difficulty": "medium",
+    "prompt": "Classify the sentiment and urgency of customer message 50: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-051",
+    "category": "information_extraction",
+    "difficulty": "hard",
+    "prompt": "Extract people, dates, and organizations as JSON from record 51: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-052",
+    "category": "sql_generation",
+    "difficulty": "easy",
+    "prompt": "Generate SQL for task 52: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-053",
+    "category": "business_analysis",
+    "difficulty": "medium",
+    "prompt": "Analyze business scenario 53: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-054",
+    "category": "reasoning",
+    "difficulty": "hard",
+    "prompt": "Reason step by step for puzzle 54: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-055",
+    "category": "coding",
+    "difficulty": "easy",
+    "prompt": "Write and explain a Python function for case 55 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-056",
+    "category": "structured_output",
+    "difficulty": "medium",
+    "prompt": "Return JSON for item 56 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-057",
+    "category": "summarization",
+    "difficulty": "hard",
+    "prompt": "Summarize the following hard passage into three bullets: Project update 57 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-058",
+    "category": "classification",
+    "difficulty": "easy",
+    "prompt": "Classify the sentiment and urgency of customer message 58: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-059",
+    "category": "information_extraction",
+    "difficulty": "medium",
+    "prompt": "Extract people, dates, and organizations as JSON from record 59: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-060",
+    "category": "sql_generation",
+    "difficulty": "hard",
+    "prompt": "Generate SQL for task 60: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-061",
+    "category": "business_analysis",
+    "difficulty": "easy",
+    "prompt": "Analyze business scenario 61: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-062",
+    "category": "reasoning",
+    "difficulty": "medium",
+    "prompt": "Reason step by step for puzzle 62: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-063",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "Write and explain a Python function for case 63 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-064",
+    "category": "structured_output",
+    "difficulty": "easy",
+    "prompt": "Return JSON for item 64 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-065",
+    "category": "summarization",
+    "difficulty": "medium",
+    "prompt": "Summarize the following medium passage into three bullets: Project update 65 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-066",
+    "category": "classification",
+    "difficulty": "hard",
+    "prompt": "Classify the sentiment and urgency of customer message 66: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-067",
+    "category": "information_extraction",
+    "difficulty": "easy",
+    "prompt": "Extract people, dates, and organizations as JSON from record 67: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-068",
+    "category": "sql_generation",
+    "difficulty": "medium",
+    "prompt": "Generate SQL for task 68: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-069",
+    "category": "business_analysis",
+    "difficulty": "hard",
+    "prompt": "Analyze business scenario 69: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-070",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "Reason step by step for puzzle 70: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-071",
+    "category": "coding",
+    "difficulty": "medium",
+    "prompt": "Write and explain a Python function for case 71 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-072",
+    "category": "structured_output",
+    "difficulty": "hard",
+    "prompt": "Return JSON for item 72 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-073",
+    "category": "summarization",
+    "difficulty": "easy",
+    "prompt": "Summarize the following easy passage into three bullets: Project update 73 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-074",
+    "category": "classification",
+    "difficulty": "medium",
+    "prompt": "Classify the sentiment and urgency of customer message 74: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-075",
+    "category": "information_extraction",
+    "difficulty": "hard",
+    "prompt": "Extract people, dates, and organizations as JSON from record 75: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-076",
+    "category": "sql_generation",
+    "difficulty": "easy",
+    "prompt": "Generate SQL for task 76: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-077",
+    "category": "business_analysis",
+    "difficulty": "medium",
+    "prompt": "Analyze business scenario 77: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-078",
+    "category": "reasoning",
+    "difficulty": "hard",
+    "prompt": "Reason step by step for puzzle 78: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-079",
+    "category": "coding",
+    "difficulty": "easy",
+    "prompt": "Write and explain a Python function for case 79 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-080",
+    "category": "structured_output",
+    "difficulty": "medium",
+    "prompt": "Return JSON for item 80 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-081",
+    "category": "summarization",
+    "difficulty": "hard",
+    "prompt": "Summarize the following hard passage into three bullets: Project update 81 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-082",
+    "category": "classification",
+    "difficulty": "easy",
+    "prompt": "Classify the sentiment and urgency of customer message 82: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-083",
+    "category": "information_extraction",
+    "difficulty": "medium",
+    "prompt": "Extract people, dates, and organizations as JSON from record 83: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-084",
+    "category": "sql_generation",
+    "difficulty": "hard",
+    "prompt": "Generate SQL for task 84: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-085",
+    "category": "business_analysis",
+    "difficulty": "easy",
+    "prompt": "Analyze business scenario 85: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-086",
+    "category": "reasoning",
+    "difficulty": "medium",
+    "prompt": "Reason step by step for puzzle 86: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-087",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "Write and explain a Python function for case 87 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-088",
+    "category": "structured_output",
+    "difficulty": "easy",
+    "prompt": "Return JSON for item 88 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-089",
+    "category": "summarization",
+    "difficulty": "medium",
+    "prompt": "Summarize the following medium passage into three bullets: Project update 89 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-090",
+    "category": "classification",
+    "difficulty": "hard",
+    "prompt": "Classify the sentiment and urgency of customer message 90: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-091",
+    "category": "information_extraction",
+    "difficulty": "easy",
+    "prompt": "Extract people, dates, and organizations as JSON from record 91: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-092",
+    "category": "sql_generation",
+    "difficulty": "medium",
+    "prompt": "Generate SQL for task 92: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-093",
+    "category": "business_analysis",
+    "difficulty": "hard",
+    "prompt": "Analyze business scenario 93: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-094",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "Reason step by step for puzzle 94: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-095",
+    "category": "coding",
+    "difficulty": "medium",
+    "prompt": "Write and explain a Python function for case 95 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-096",
+    "category": "structured_output",
+    "difficulty": "hard",
+    "prompt": "Return JSON for item 96 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-097",
+    "category": "summarization",
+    "difficulty": "easy",
+    "prompt": "Summarize the following easy passage into three bullets: Project update 97 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-098",
+    "category": "classification",
+    "difficulty": "medium",
+    "prompt": "Classify the sentiment and urgency of customer message 98: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-099",
+    "category": "information_extraction",
+    "difficulty": "hard",
+    "prompt": "Extract people, dates, and organizations as JSON from record 99: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-100",
+    "category": "sql_generation",
+    "difficulty": "easy",
+    "prompt": "Generate SQL for task 100: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-101",
+    "category": "business_analysis",
+    "difficulty": "medium",
+    "prompt": "Analyze business scenario 101: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-102",
+    "category": "reasoning",
+    "difficulty": "hard",
+    "prompt": "Reason step by step for puzzle 102: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-103",
+    "category": "coding",
+    "difficulty": "easy",
+    "prompt": "Write and explain a Python function for case 103 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-104",
+    "category": "structured_output",
+    "difficulty": "medium",
+    "prompt": "Return JSON for item 104 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-105",
+    "category": "summarization",
+    "difficulty": "hard",
+    "prompt": "Summarize the following hard passage into three bullets: Project update 105 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-106",
+    "category": "classification",
+    "difficulty": "easy",
+    "prompt": "Classify the sentiment and urgency of customer message 106: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-107",
+    "category": "information_extraction",
+    "difficulty": "medium",
+    "prompt": "Extract people, dates, and organizations as JSON from record 107: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-108",
+    "category": "sql_generation",
+    "difficulty": "hard",
+    "prompt": "Generate SQL for task 108: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-109",
+    "category": "business_analysis",
+    "difficulty": "easy",
+    "prompt": "Analyze business scenario 109: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-110",
+    "category": "reasoning",
+    "difficulty": "medium",
+    "prompt": "Reason step by step for puzzle 110: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-111",
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt": "Write and explain a Python function for case 111 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-112",
+    "category": "structured_output",
+    "difficulty": "easy",
+    "prompt": "Return JSON for item 112 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-113",
+    "category": "summarization",
+    "difficulty": "medium",
+    "prompt": "Summarize the following medium passage into three bullets: Project update 113 covers scope, risks, schedule, and ownership.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-114",
+    "category": "classification",
+    "difficulty": "hard",
+    "prompt": "Classify the sentiment and urgency of customer message 114: The delivery is delayed and I need it before Friday.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-115",
+    "category": "information_extraction",
+    "difficulty": "easy",
+    "prompt": "Extract people, dates, and organizations as JSON from record 115: Maya at Northwind meets Lee on 2026-09-15.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-116",
+    "category": "sql_generation",
+    "difficulty": "medium",
+    "prompt": "Generate SQL for task 116: return the top customers by revenue in the last 90 days, including ties.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-117",
+    "category": "business_analysis",
+    "difficulty": "hard",
+    "prompt": "Analyze business scenario 117: a SaaS company has slowing growth and rising acquisition cost; recommend prioritized actions.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-118",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt": "Reason step by step for puzzle 118: determine a consistent ordering under five stated precedence constraints.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-119",
+    "category": "coding",
+    "difficulty": "medium",
+    "prompt": "Write and explain a Python function for case 119 that groups intervals and handles invalid or overlapping inputs.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  },
+  {
+    "id": "task-120",
+    "category": "structured_output",
+    "difficulty": "hard",
+    "prompt": "Return JSON for item 120 with validated fields name, priority, owner, due_date, and nested risks.",
+    "reference": null,
+    "evaluation_method": "manual_or_task_specific",
+    "note": "Benchmark input only. No model result or score is asserted."
+  }
+]
